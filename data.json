@@ -1,5 +1,5 @@
 {
-  "total_missions": 199,
+  "total_missions": 200,
   "total_distance": 4413,
   "total_weight": 24894,
   "evac_people": 9,
@@ -14,7 +14,7 @@
   "stalker_evac_300": 0,
   "stalker_evac_200": 0,
   "stalker_evac_nrk": 2,
-  "black_missions": 60,
+  "black_missions": 61,
   "black_distance": 1727,
   "black_weight": 10351,
   "black_evac_300": 5,
